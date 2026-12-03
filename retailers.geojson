@@ -13251,6 +13251,27 @@
           45.7454555
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "retailer": "SFC Dispensary",
+        "license": "C10-0001841-LIC",
+        "address1": "1545 Ocean Ave",
+        "address2": "",
+        "city": "San Francisco",
+        "state": "CA",
+        "zip": "94112",
+        "directionUrl": "https://maps.app.goo.gl/j83djdCxQ4kA61tr7",
+        "storeUrl": "https://sfcdispensary.com"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.45893605805722,
+          37.724482824882415
+        ]
+      }
     }
   ]
 }
